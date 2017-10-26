@@ -1,1 +1,1 @@
-![](https://www.what-dog.net/Images/faces2/scroll004.jpg)
+Welcome to Teensy/Marlin Wiki!
