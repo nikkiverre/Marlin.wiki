@@ -1,6 +1,6 @@
 Welcome to Teensy/Marlin Wiki!
 
-The following is an excerpt from the 30 day blog series on building a 3D printer engine I created at [nxp.com](https://community.nxp.com/groups/demos/blog/2014/06/23/build-a-3d-printer-in-2-weeks)
+The following is an excerpt of a 30 day blog series I created at [nxp.com](https://community.nxp.com/groups/demos/blog/2014/06/23/build-a-3d-printer-in-2-weeks) on building a ARM based 3D printer engine. 
 
 This idea was to log the investigation and development of a NXP Demo using a 3D printer controller based on current "common" state of the art. Motor interface board: the open source standard "RepRap Arduino Mega Pololu Shield, or RAMPS for short. MXP Microcontroller: the Arduino code compatible PJRC Teensy 3.1.
 
