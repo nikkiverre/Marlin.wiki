@@ -1,6 +1,7 @@
 Day 2
 
 ![Alt Text](riptee2.png) 
+
 R.I.P Teensy.... Just when I was gettin attached to this little guy, he's toast. No smoke or fire or anything, thank goodness. Just a bruised finger. Anyway, more on this later...
 
 **Software**:
@@ -18,6 +19,7 @@ Paul got the Marlin code to compile on the Teensy 3.1, here's his version of Mar
 
 
 **Baby  Tests:**
+
 I plugged in my teensy and ran Paul's modified version of Marlin and no more compilation errors. So, the next baby step is for us to get a couple of stepper motors and see if they can start moving with the Marlin code.
 
 
