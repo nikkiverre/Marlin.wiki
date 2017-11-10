@@ -1,8 +1,10 @@
 Day 2
 
-![Alt Text](riptee2.png)  R.I.P Teensy.... Just when I was gettin attached to this little guy,![Alt Text](riptee2.png)  he's toast. No smoke or fire or anything, thank goodness. Just a bruised finger. Anyway, more on this later...
+![Alt Text](riptee2.png) 
+R.I.P Teensy.... Just when I was gettin attached to this little guy, he's toast. No smoke or fire or anything, thank goodness. Just a bruised finger. Anyway, more on this later...
 
-Software:
+**Software**:
+
 I spent some time researching the different types of software we can use for our 3D printer engine. I decided to move forward with the Marlin code because it is more stable and has more features than the Teacup and aPrinter software that I mentioned yesterday.
 ![Alt Text](teensy31_front_pinout3.png)
  
