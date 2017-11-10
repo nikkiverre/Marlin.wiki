@@ -22,13 +22,13 @@ As far as the firmware goes, luckily there is open source 3D printer firmware av
 ### Getting Familiar with the board – Teensy 3.1:
 I thought it would be a good idea to make sure my Teensy 3.1 board is working properly before getting started. Did I already mention how easy I found the Teensy 3.1 to program and use? Anyway, I followed the simple and detailed steps on their website to get familiar with it:
                                                                                         
-Step 1: Plug in the Teensy board and follow the steps highlighted on the PJRC website: https://www.pjrc.com/teensy/first_use.html
+**Step 1**: Plug in the Teensy board and follow the steps highlighted on the PJRC website: https://www.pjrc.com/teensy/first_use.html
  
-Step 2: Download the Teensy loader application: https://www.pjrc.com/teensy/loader.html
+**Step 2**: Download the Teensy loader application: https://www.pjrc.com/teensy/loader.html
  
-Step 3: We need to download Teensyduino, a software add-on for the Arduino IDE. Make sure to download the Arduino IDE first before you download the Teensyduino add-on. Follow these steps: https://www.pjrc.com/teensy/td_download.html
+**Step 3**: We need to download Teensyduino, a software add-on for the Arduino IDE. Make sure to download the Arduino IDE first before you download the Teensyduino add-on. Follow these steps: https://www.pjrc.com/teensy/td_download.html
  
-Step 4: Ensure Teensyduino works properly. Follow these steps: https://www.pjrc.com/teensy/tutorial.html
+**Step 4**: Ensure Teensyduino works properly. Follow these steps: https://www.pjrc.com/teensy/tutorial.html
  
  
 Now that we are familiar with the board, we can start looking into the open source 3D printer software and see what changes we need to make to port over to our Teensy 3.1.
